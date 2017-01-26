@@ -4,6 +4,7 @@
 ### Electronics Components
 ### Assembly Pieces
 ## Prep Glueing
+We have a [Gluing Video](https://youtu.be/aAqb89PoTRg) available that shows the gluing steps!
 ## Parts Assembly
 ### Assembling the Top Servos
 1. Insert the ball bearings into the servo mount.
